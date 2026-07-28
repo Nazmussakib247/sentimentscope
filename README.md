@@ -259,5 +259,4 @@ Released under the [MIT License](LICENSE).
 
 - GitHub: [@Nazmussakib247](https://github.com/Nazmussakib247)
 - LinkedIn: [nazmussakib247](https://www.linkedin.com/in/nazmussakib247/)
-#   s e n t i m e n t s c o p e  
- 
+- Medium: 
