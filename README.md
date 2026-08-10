@@ -259,4 +259,5 @@ Released under the [MIT License](LICENSE).
 
 - GitHub: [@Nazmussakib247](https://github.com/Nazmussakib247)
 - LinkedIn: [nazmussakib247](https://www.linkedin.com/in/nazmussakib247/)
-- Medium: 
+- Medium: [How I Built this](https://medium.com/@nazmussakib.cse.nubt/i-built-sentimentscope-a-bilingual-english-bangla-sentiment-analysis-platform-that-runs-a93fb9996a68)
+ [![How I Built this](./docs/screenshots/medium.jpeg)](https://medium.com/@nazmussakib.cse.nubt/i-built-sentimentscope-a-bilingual-english-bangla-sentiment-analysis-platform-that-runs-a93fb9996a68)
